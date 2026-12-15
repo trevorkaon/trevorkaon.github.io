@@ -493,22 +493,41 @@
 
   section p + p { margin-top: 0.85rem; }
 
-  .interest { margin-top: 1.75rem; }
+  .research-lead {
+    max-width: 61ch;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
 
-  .interest .q {
+  .interest {
+    max-width: 66ch;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .interest > h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .interest .q,
+  .interest-subquestion {
     font-style: italic;
     color: var(--muted);
-    margin-top: 0.45rem;
+    margin-top: 0.4rem;
     line-height: 1.55;
   }
 
   .interest-subsection {
     margin-top: 1rem;
-    margin-inline-start: 0.75rem;
+    margin-inline-start: 0.625rem;
+    padding-inline-start: 0.75rem;
+    border-inline-start: 2px solid var(--line);
   }
 
   .interest-subsection h4 {
-    font-size: 13px;
+    font-size: 0.875rem;
     margin: 0;
   }
 
@@ -683,7 +702,7 @@
 </section>
 <section id="research-interests">
 <h2>Research Interests</h2>
-<p><strong>How can we design and evaluate security and privacy protections that work for the people who build, operate and rely on digital systems?</strong></p>
+<p class="research-lead"><strong>How can we design and evaluate security and privacy protections that work for the people who build, operate and rely on digital systems?</strong></p>
 <p>I want to understand how people use security tools in everyday settings and use those findings to design and evaluate improvements.</p>
 <article class="interest">
 <h3>Organisational Security and Operations</h3>
@@ -696,7 +715,8 @@
 <p class="d">I am interested in how interface design, language, accessibility and available support shape people's choices, particularly when they have few alternatives to the services they use.</p>
 <div class="interest-subsection">
 <h4>Privacy-Enhancing Technologies</h4>
-<p class="d">How much personal information does a digital service need to do what someone asks of it? I want to study what services collect and share in practice, then test protections that limit unnecessary disclosure while still letting people complete their tasks. AI assistants are one setting I would like to explore, especially when they draw on information from other apps or services.</p>
+<p class="interest-subquestion">How much personal information does a digital service need to do what someone asks of it?</p>
+<p class="d">I want to study what services collect and share in practice, then test protections that limit unnecessary disclosure while still letting people complete their tasks. AI assistants are one setting I would like to explore, especially when they draw on information from other apps or services.</p>
 </div>
 </article>
 </section>
